@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<clientes>
+    <cliente>
+        <id>1</id>
+        <nome>André Rocha</nome>
+        <email>andre@email.com</email>
+    </cliente>
+    <cliente>
+        <id>2</id>
+        <nome>Maria Silva</nome>
+        <email>maria@email.com</email>
+    </cliente>
+    <cliente>
+        <id>3</id>
+        <nome>Pedro Santos</nome>
+        <email>pedro@email.com</email>
+    </cliente>
+    <cliente>
+        <id>4</id>
+        <nome>Ana Oliveira</nome>
+        <email>ana@email.com</email>
+    </cliente>
+    <cliente>
+        <id>5</id>
+        <nome>Lucas Souza</nome>
+        <email>lucas@email.com</email>
+    </cliente>
+<clientes>
